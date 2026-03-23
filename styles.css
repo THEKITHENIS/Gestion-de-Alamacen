@@ -1,0 +1,103 @@
+.tool-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.tool-card:hover {
+  box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.scanner-container {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.scanner-viewport {
+  position: relative;
+  width: 100%;
+  height: 300px;
+}
+
+.dashboard-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.dashboard-card.bg-warning {
+  background-color: #fff3cd !important;
+  border: 1px solid #ffeeba;
+}
+
+.dashboard-card.bg-warning:hover {
+  background-color: #ffe8b3 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.dashboard-card small {
+  font-size: 0.8em;
+  margin-top: 5px;
+}
+
+.dashboard-card .bi-exclamation-triangle-fill {
+  color: #dc3545;
+  margin-left: 5px;
+}
+
+.dashboard-stat {
+  font-size: 2em;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.history-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.history-item:hover {
+  background-color: #f8f9fa;
+}
+
+#barcode-scanner {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+.product-card.low-stock {
+  border-color: #dc3545;
+  background-color: #fff8f8;
+}
+
+.stock-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.consumption-stats {
+  font-size: 1.1em;
+  margin-top: 10px;
+}
